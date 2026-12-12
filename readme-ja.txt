@@ -2,9 +2,9 @@
 Contributors: ofbita
 Tags: basketball, scorebook, sports, timer, pdf
 Requires at least: 5.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.2
-Stable Tag: 1.1.0
+Stable Tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -22,7 +22,7 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 * **タイムスタンプ記録:** すべてのファウルとタイムアウトを正確な試合時間で記録
 * **ランニングスコア:** 1〜160点のビジュアルランニングスコア表示（時間と選手番号付き）
 * **印刷対応:** A4横向き用紙に最適化。ブラウザからPDF保存可能
-* **データ永続化とバックアップ:** ブラウザ的LocalStorageに自動保存されるため、不意のページ更新でもデータは失われません。ただし、ブラウザのキャッシュ削除や端末故障に備え、重要な試合では「JSONエクスポート」機能による外部保存を強く推奨します。
+* **データ永続化とバックアップ:** ブラウザのLocalStorageに自動保存されるため、不意のページ更新でもデータは失われません。ただし、ブラウザのキャッシュ削除や端末故障に備え、重要な試合では「JSONエクスポート」機能による外部保存を強く推奨します。
 * **JSONインポート/エクスポート:** 試合データをJSONファイルとして保存し、バックアップ、共有、テンプレートとして利用可能
 * **データベース肥大化なし:** すべてのデータはクライアントサイド（Alpine.js）で処理され、WordPressデータベースを汚しません
 
@@ -83,6 +83,17 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 4. A4横向き印刷プレビュー
 
 == 変更履歴 ==
+
+= 1.1.1 =
+
+* 更新: WordPress 7.2 までの動作確認を実施
+* 修正: 設定画面のショートコードコピー通知（`admin.js`）が日本語ハードコードになっていた不具合を修正し、多言語翻訳（i18n）に対応
+* 修正: 英語版（`index-en.html`）の `ensureMetaDefaults()` で `winnerTeam` / `gameEndTime` の初期値補完が欠落していたパリティ不整合を修正
+* 修正: `shared/mini-adapter.js` の `toViewModel()` 18名枠スライスをミニバス版と完全同期
+* 修正: ショートコード `height` 属性の `esc_attr()` 二重適用を解消し、許可する CSS 長さ単位の検証を追加
+* 修正: 日本語ロケール判定（`ja*`）を全箇所で統一し、外部デモリンクへ `rel="noopener noreferrer"` を追加
+* 改善: アプリ内部の CSS / JS 読み込みへバージョン付与（`?v=1.1.1`）を追加し、アップデート時のブラウザキャッシュ残留を防止
+* 修正: `readme-ja.txt` 内の誤字を修正
 
 = 1.1.0 =
 
@@ -165,6 +176,10 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 * 初回リリース
 
 == アップグレード通知 ==
+
+= 1.1.1 =
+
+WordPress 7.2 互換性対応とメンテナンスアップデートです。設定画面のコピー通知の多言語対応、英語版のメタデータ初期値パリティ修正、ショートコード `height` 属性の検証強化などを含みます。すべてのユーザーにアップデートを推奨します。
 
 = 1.1.0 =
 

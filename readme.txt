@@ -2,9 +2,9 @@
 Tags: basketball, scorebook, sports, timer, pdf
 Contributors: ofbita
 Requires at least: 5.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.2
-Stable Tag: 1.1.0
+Stable Tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,16 @@ If you opt in, the plugin sends **anonymous event counts only** (plugin version,
 4. Print preview optimized for A4 landscape
 
 == Changelog ==
+
+= 1.1.1 =
+
+* Updated: Tested up to WordPress 7.2.
+* Fixed: Internationalized clipboard copy alerts in the settings page (`admin.js`) so English and other locales no longer display hardcoded Japanese dialogs.
+* Fixed: Restored missing `winnerTeam` and `gameEndTime` defaults in `ensureMetaDefaults()` on the English version (`index-en.html`) for parity with the Japanese version.
+* Fixed: Synchronized `shared/mini-adapter.js` (`toViewModel` 18-player slice) with the Mini Basketball edition to ensure full shared core parity.
+* Fixed: Removed duplicate `esc_attr()` escaping and added CSS unit validation for the shortcode `height` attribute.
+* Fixed: Unified Japanese locale detection (`ja*`) across shortcode, privacy policy, and review prompt links, and added `rel="noopener noreferrer"` to the external demo link.
+* Improved: Added version query strings (`?v=1.1.1`) to internal app stylesheet and script assets to prevent stale browser cache after updates.
 
 = 1.1.0 =
 
@@ -157,6 +167,10 @@ If you opt in, the plugin sends **anonymous event counts only** (plugin version,
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+
+Compatibility and maintenance update: tested with WordPress 7.2, fixes hardcoded Japanese clipboard alerts on non-Japanese settings pages, resolves English metadata default parity, and hardens shortcode height handling. Recommended for all users.
 
 = 1.1.0 =
 

@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Basketball Scorebook 1.0.9\n"
+"Project-Id-Version: Basketball Scorebook 1.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/basketball-scorebook\n"
 "POT-Creation-Date: 2026-05-04T08:29:44+00:00\n"
-"PO-Revision-Date: 2026-06-28 19:30+0900\n"
+"PO-Revision-Date: 2026-12-12 10:10+0900\n"
 "Last-Translator: ofbita <https://doc778.com/>\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -193,3 +193,11 @@ msgstr "コード内の開発元へのリンクや著作権表示を削除・改
 #: basketball-scorebook.php:468
 msgid ". Thank you for your understanding."
 msgstr "とさせていただきます。ご理解をお願いいたします。"
+
+#: basketball-scorebook.php:308
+msgid "Copied!"
+msgstr "コピーしました!"
+
+#: basketball-scorebook.php:309
+msgid "Failed to copy. Please copy manually."
+msgstr "コピーに失敗しました。手動でコピーしてください。"

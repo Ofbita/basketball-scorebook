@@ -5,6 +5,10 @@
     'use strict';
 
     document.addEventListener('DOMContentLoaded', function() {
+        const i18n = (typeof window !== 'undefined' && window.baskscAdminI18n) ? window.baskscAdminI18n : {};
+        const msgCopied = i18n.copied || 'Copied!';
+        const msgCopyFailed = i18n.copyFailed || 'Failed to copy. Please copy manually.';
+
         // クリップボードコピー機能
         const copyButtons = document.querySelectorAll('[data-clipboard-target]');
         
@@ -21,7 +25,7 @@
                 
                 if (navigator.clipboard && navigator.clipboard.writeText) {
                     navigator.clipboard.writeText(text).then(function() {
-                        alert('コピーしました!');
+                        alert(msgCopied);
                     }).catch(function() {
                         fallbackCopyToClipboard(text);
                     });
@@ -44,9 +48,9 @@
             
             try {
                 document.execCommand('copy');
-                alert('コピーしました!');
+                alert(msgCopied);
             } catch (err) {
-                alert('コピーに失敗しました。手動でコピーしてください。');
+                alert(msgCopyFailed);
             }
             
             document.body.removeChild(textarea);

@@ -3,7 +3,7 @@
  * Plugin Name: Basketball Scorebook
  * Plugin URI: https://doc778.com/scorebook/
  * Description: Free digital basketball scorebook for games. Features timestamps, LocalStorage saving, and PDF printing support.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Author: ofbita
  * Author URI: https://doc778.com/
  * Copyright: 2025 ofbita / Basketball Manual
@@ -33,7 +33,7 @@ function basksc_allowed_redirect_hosts($hosts)
 add_filter('allowed_redirect_hosts', 'basksc_allowed_redirect_hosts', 10, 1);
 
 // 4文字以上のプレフィックスを使用
-define('BASKSC_VERSION', '1.1.0');
+define('BASKSC_VERSION', '1.1.1');
 define('BASKSC_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('BASKSC_PLUGIN_DIR', plugin_dir_path(__FILE__));
 
@@ -228,7 +228,7 @@ function basketball_scorebook_shortcode($atts)
 
     $locale = get_locale();
     $html_file = 'index-en.html';
-    if ($locale === 'ja') {
+    if (strpos((string) $locale, 'ja') === 0) {
         $html_file = 'index.html';
     }
     
@@ -244,7 +244,10 @@ function basketball_scorebook_shortcode($atts)
         ),
         BASKSC_PLUGIN_URL . 'assets/app/' . $html_file
     );
-    $height     = esc_attr($atts['height']);
+    $raw_height = is_string($atts['height']) ? trim($atts['height']) : '';
+    $height = preg_match('/^\d+(?:\.\d+)?(?:px|vh|vw|%|em|rem|dvh|svh|lvh)$/', $raw_height)
+        ? $raw_height
+        : '85vh';
 
     ob_start();
     ?>
@@ -297,6 +300,15 @@ function basketball_scorebook_enqueue_admin_assets($hook)
         array(),
         BASKSC_VERSION,
         true
+    );
+
+    wp_localize_script(
+        'basketball-scorebook-admin',
+        'baskscAdminI18n',
+        array(
+            'copied'     => __('Copied!', 'basketball-scorebook'),
+            'copyFailed' => __('Failed to copy. Please copy manually.', 'basketball-scorebook'),
+        )
     );
 }
 add_action('admin_enqueue_scripts', 'basketball_scorebook_enqueue_admin_assets');
@@ -456,7 +468,7 @@ function basketball_scorebook_settings_page()
         <p><?php echo esc_html__('For detailed usage instructions, examples, and the latest information, please visit the developer\'s website. It also serves as a full-featured demo of this plugin.', 'basketball-scorebook'); ?></p>
         <p>
             👉
-            <a href="https://doc778.com/scorebook/" target="_blank" class="basksc-demo-link">
+            <a href="https://doc778.com/scorebook/" target="_blank" rel="noopener noreferrer" class="basksc-demo-link">
                 <?php echo esc_html__('【Official】Basketball Scorebook Usage Guide & Demo Site', 'basketball-scorebook'); ?>
             </a>
         </p>
@@ -553,7 +565,7 @@ function basksc_handle_review_prompt()
     if ($target === 'help') {
         basksc_send_telemetry_event('review_prompt_clicked', 'target=help');
         $locale = get_locale();
-        $url = ($locale === 'ja')
+        $url = (strpos((string) $locale, 'ja') === 0)
             ? 'https://doc778.com/help-scorebook'
             : 'https://doc778.com/help-scorebook-en';
         wp_safe_redirect($url);

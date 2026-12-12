@@ -354,7 +354,7 @@
           assistantCoachLicenseNo: src.teams.home.assistantCoachLicenseNo || '',
           coachCancelled: !!src.teams.home.coachCancelled,
           assistantCoachCancelled: !!src.teams.home.assistantCoachCancelled,
-          players: ensureArray(src.teams.home.players).slice(0, 15).map(function (player, idx) {
+          players: ensureArray(src.teams.home.players).slice(0, 18).map(function (player, idx) {
             return mapCommonPlayerToMini(player, idx, 'home');
           }),
           teamState: {
@@ -371,7 +371,7 @@
           assistantCoachLicenseNo: src.teams.away.assistantCoachLicenseNo || '',
           coachCancelled: !!src.teams.away.coachCancelled,
           assistantCoachCancelled: !!src.teams.away.assistantCoachCancelled,
-          players: ensureArray(src.teams.away.players).slice(0, 15).map(function (player, idx) {
+          players: ensureArray(src.teams.away.players).slice(0, 18).map(function (player, idx) {
             return mapCommonPlayerToMini(player, idx, 'away');
           }),
           teamState: {
