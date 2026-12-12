@@ -2,190 +2,198 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Basketball Scorebook 1.1.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/basketball-scorebook\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-23T07:51:51+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-12T02:04:10+00:00\n"
+"Project-Id-Version: Basketball Scorebook 1.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/basketball-scorebook\n"
 "X-Domain: basketball-scorebook\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: basketball-scorebook.php
-#: basketball-scorebook.php:256
-#: basketball-scorebook.php:311
+#: basketball-scorebook.php:3
+#: basketball-scorebook.php:259
+#: basketball-scorebook.php:323
 msgid "Basketball Scorebook"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: basketball-scorebook.php
+#: basketball-scorebook.php:4
 msgid "https://doc778.com/scorebook/"
 msgstr ""
 
 #. Description of the plugin
-#: basketball-scorebook.php
+#: basketball-scorebook.php:5
 msgid "Free digital basketball scorebook for games. Features timestamps, LocalStorage saving, and PDF printing support."
 msgstr ""
 
 #. Author of the plugin
-#: basketball-scorebook.php
+#: basketball-scorebook.php:7
 msgid "ofbita"
 msgstr ""
 
 #. Author URI of the plugin
-#: basketball-scorebook.php
+#: basketball-scorebook.php:8
 msgid "https://doc778.com/"
 msgstr ""
 
-#: basketball-scorebook.php:262
+#: basketball-scorebook.php:265
 msgid "📱 Recommended Environment:"
 msgstr ""
 
-#: basketball-scorebook.php:263
+#: basketball-scorebook.php:266
 msgid "We recommend using landscape mode on iPad or PC with Safari / Chrome (LINE in-app browser is not recommended)."
 msgstr ""
 
-#: basketball-scorebook.php:265
+#: basketball-scorebook.php:268
 msgid "💾 Data Storage:"
 msgstr ""
 
-#: basketball-scorebook.php:266
+#: basketball-scorebook.php:269
 msgid "Your input is automatically saved to browser LocalStorage. Data will be restored when you revisit using the same device and browser."
 msgstr ""
 
-#: basketball-scorebook.php:268
+#: basketball-scorebook.php:271
 msgid "🖨️ Print / PDF:"
 msgstr ""
 
-#: basketball-scorebook.php:269
+#: basketball-scorebook.php:272
 msgid "You can print or save as PDF in A4 landscape format from the \"Print / PDF\" button in the app."
 msgstr ""
 
+#: basketball-scorebook.php:309
+msgid "Copied!"
+msgstr ""
+
 #: basketball-scorebook.php:310
+msgid "Failed to copy. Please copy manually."
+msgstr ""
+
+#: basketball-scorebook.php:322
 msgid "Basketball Scorebook Settings"
 msgstr ""
 
-#: basketball-scorebook.php:352
+#: basketball-scorebook.php:364
 msgid "Basketball Scorebook - Settings and Usage"
 msgstr ""
 
-#: basketball-scorebook.php:355
+#: basketball-scorebook.php:367
 msgid "Privacy / Data Storage"
 msgstr ""
 
-#: basketball-scorebook.php:356
+#: basketball-scorebook.php:368
 msgid "Your scorebook data is saved in your browser (LocalStorage). It is not saved to the WordPress database."
 msgstr ""
 
-#: basketball-scorebook.php:357
+#: basketball-scorebook.php:369
 msgid "For important games, we recommend exporting JSON as a backup."
 msgstr ""
 
-#: basketball-scorebook.php:364
+#: basketball-scorebook.php:376
 msgid "Anonymous Usage Statistics (Opt-in)"
 msgstr ""
 
-#: basketball-scorebook.php:369
+#: basketball-scorebook.php:381
 msgid "Send anonymous usage events to help improve this plugin (default: OFF)."
 msgstr ""
 
-#: basketball-scorebook.php:372
+#: basketball-scorebook.php:384
 msgid "We only send minimal event data (plugin version, WP/PHP version, locale, and event name). We do not send your site URL, email address, or any scorebook contents."
 msgstr ""
 
-#: basketball-scorebook.php:374
+#: basketball-scorebook.php:386
 msgid "Save Changes"
 msgstr ""
 
-#: basketball-scorebook.php:378
+#: basketball-scorebook.php:390
 msgid "Please add the following shortcode to any post or page. We recommend using the widest page template (full-width, etc.) for the best experience."
 msgstr ""
 
-#: basketball-scorebook.php:382
-#: basketball-scorebook.php:445
+#: basketball-scorebook.php:394
+#: basketball-scorebook.php:457
 msgid "Copy"
 msgstr ""
 
-#: basketball-scorebook.php:389
+#: basketball-scorebook.php:401
 msgid "Thanks for using Basketball Scorebook!"
 msgstr ""
 
-#: basketball-scorebook.php:390
+#: basketball-scorebook.php:402
 msgid "If you find it helpful, a review would really support ongoing development."
 msgstr ""
 
-#: basketball-scorebook.php:422
+#: basketball-scorebook.php:434
 msgid "Leave a Review"
 msgstr ""
 
-#: basketball-scorebook.php:425
+#: basketball-scorebook.php:437
 msgid "View Help"
 msgstr ""
 
-#: basketball-scorebook.php:428
+#: basketball-scorebook.php:440
 msgid "Not Now"
 msgstr ""
 
-#: basketball-scorebook.php:434
+#: basketball-scorebook.php:446
 msgid "Height Customization"
 msgstr ""
 
-#: basketball-scorebook.php:436
+#: basketball-scorebook.php:448
 msgid "To customize the iframe height, specify the "
 msgstr ""
 
-#: basketball-scorebook.php:438
+#: basketball-scorebook.php:450
 msgid "attribute. The default is "
 msgstr ""
 
-#: basketball-scorebook.php:440
+#: basketball-scorebook.php:452
 msgid "(85% of viewport height)."
 msgstr ""
 
-#: basketball-scorebook.php:449
+#: basketball-scorebook.php:461
 msgid "Usage Examples:"
 msgstr ""
 
-#: basketball-scorebook.php:450
+#: basketball-scorebook.php:462
 msgid "Full screen height"
 msgstr ""
 
-#: basketball-scorebook.php:451
+#: basketball-scorebook.php:463
 msgid "Fixed 600 pixels"
 msgstr ""
 
-#: basketball-scorebook.php:452
+#: basketball-scorebook.php:464
 msgid "90% of screen height"
 msgstr ""
 
-#: basketball-scorebook.php:455
+#: basketball-scorebook.php:467
 msgid "Usage & Demo Site"
 msgstr ""
 
-#: basketball-scorebook.php:456
+#: basketball-scorebook.php:468
 msgid "For detailed usage instructions, examples, and the latest information, please visit the developer's website. It also serves as a full-featured demo of this plugin."
 msgstr ""
 
-#: basketball-scorebook.php:460
+#: basketball-scorebook.php:472
 msgid "【Official】Basketball Scorebook Usage Guide & Demo Site"
 msgstr ""
 
-#: basketball-scorebook.php:464
+#: basketball-scorebook.php:476
 msgid "Support Notice"
 msgstr ""
 
-#: basketball-scorebook.php:466
+#: basketball-scorebook.php:478
 msgid "This plugin is provided under the GPL license, but "
 msgstr ""
 
-#: basketball-scorebook.php:467
+#: basketball-scorebook.php:479
 msgid "if you remove or modify the developer links or copyright notices in the code, that version will be considered unofficial and will not be eligible for support or bug fixes"
 msgstr ""
 
-#: basketball-scorebook.php:468
+#: basketball-scorebook.php:480
 msgid ". Thank you for your understanding."
 msgstr ""
